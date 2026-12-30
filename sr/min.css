@@ -136,3 +136,9 @@ footer.gutter{display:block;padding-inline:max(16px,calc(50vw - 620px));border:0
 @media(prefers-reduced-motion:reduce){.pd-ph .pd-cut img{transition:none}}
 .pd-ph:not(.poster)>img{padding:0;box-sizing:border-box}
 #sv .sw:not(.rg) button.wt{justify-content:center}
+
+#sv .act .gv{display:flex;gap:16px}#sv .act .gv button{font-size:14px;gap:5px;color:var(--ink-2)}#sv .act .gv button[hidden],.pd-gv button[hidden]{display:none}#sv .act .gv svg,#sv .inf.full .act .gv svg{width:18px;height:18px;transform:none}
+.pd-gv{display:flex;gap:26px}.pd-gv button{display:flex;align-items:center;gap:7px;min-height:44px;padding:0;border:0;background:none;color:#e2b26e;font:400 15px/1 var(--body);cursor:pointer}
+.apl-say{position:fixed;z-index:60;left:50%;bottom:110px;transform:translate(-50%,8px);background:#f3e9d8;color:#1c150b;font:500 14px/1 var(--body);padding:12px 18px;border-radius:99px;opacity:0;pointer-events:none;transition:.25s}.apl-say.on{opacity:1;transform:translate(-50%,0)}.apl-say:empty{display:none}
+@media(max-width:480px){#sv .act .gv{gap:12px}#sv .act .call{font-size:0;gap:0}#sv .act .call::after{content:"Call";font-size:15px}}
+#series{overflow-x:clip}
